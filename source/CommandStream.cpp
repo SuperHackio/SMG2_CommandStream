@@ -2,6 +2,7 @@
 #include "Kamek/hooks.h"
 #include "Game/LiveActor/LiveActor.h"
 #include "Game/Screen/LayoutActor.h"
+#include "Game/Screen/StarPointerDirector.h"
 #include "Game/Screen/StarPointerCommandStream.h"
 #include "Game/Screen/StarPointerBlur.h"
 #include "Game/Screen/StarPointerLayout.h"
