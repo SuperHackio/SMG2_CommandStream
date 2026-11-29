@@ -21,8 +21,8 @@
       ],
       "StationedFileEntry": [
         {
-          "Type1": "1",
-          "Type2": "7",
+          "HeapType" : "HEAP_TYPE_GDDR",
+          "LoadType" : "LOAD_TYPE_LAYOUT_1",
           "Path": "/LayoutData/CommandStream.arc"
         }
       ],
